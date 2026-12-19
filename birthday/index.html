@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Pierre's birthday dinner</title>
-<meta property="og:title" content="Pierre's birthday dinner">
+<title>Young CEO's birthday dinner</title>
+<meta property="og:title" content="Young CEO's birthday dinner">
 <meta property="og:image" content="https://byemg.github.io/birthday/toast.jpg">
 <meta property="og:description" content="Wed 23 December, 6:45pm at The Alchemist Victoria. Tap to RSVP.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,7 +36,7 @@ a{color:var(--ink)}
 <header class="poster">
 <h1 class="big"><span>Cheers</span><span>to another</span><span>year.</span></h1>
 <div class="mid">
-<p class="tag"><span>Pierre's</span><span>birthday.</span><span>All black.</span><span>No excuses.</span></p>
+<p class="tag"><span>Young CEO's</span><span>birthday.</span><span>All black.</span><span>No excuses.</span></p>
 <img class="photo" src="toast.jpg" alt="Raising a glass for the toast" width="900" height="1151">
 </div>
 <div class="join">Join us to celebrate</div>
@@ -88,14 +88,14 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:6px 18px 40px}
 <label class="choice"><input type="radio" name="ans" id="yes" value="Yes"><span>I'm coming</span></label>
 <label class="choice"><input type="radio" name="ans" id="no" value="No"><span>Can't make it</span></label>
 </div></div>
-<div class="field"><label for="note">Anything Pierre should know? (optional)</label><textarea id="note" placeholder="Dietary needs, running late, a plus one…"></textarea></div>
+<div class="field"><label for="note">Anything Young CEO should know? (optional)</label><textarea id="note" placeholder="Dietary needs, running late, a plus one…"></textarea></div>
 <button class="go" type="submit">Continue</button>
 <p class="err" id="err" role="alert"></p>
 </form>
 
 <div class="done" id="done" aria-live="polite">
 <h2 id="dt"></h2>
-<p>One last step: send your reply so it reaches Pierre.</p>
+<p>One last step: send your reply so it reaches Young CEO.</p>
 <div class="btns">
 <a class="mail" id="mail" href="#">Send by email</a>
 <a class="wa" id="wa" href="#">Send on WhatsApp</a>
@@ -122,12 +122,12 @@ form.addEventListener("submit",e=>{
   $("err").textContent="";
   const yes=ans.value==="Yes";
   const note=$("note").value.trim();
-  const subject="RSVP | Pierre's birthday | "+name+" | "+ans.value;
+  const subject="RSVP | Young CEO's birthday | "+name+" | "+ans.value;
   text=(yes?"I'm coming to your birthday dinner on Wed 23 Dec at The Alchemist Victoria, 6:45pm.":"Sorry, I can't make your birthday dinner on Wed 23 Dec.")+"\nName: "+name+(note?"\nNote: "+note:"");
-  $("dt").textContent=yes?"See you there, "+name.split(" ")[0]+".":"Thanks for letting Pierre know.";
+  $("dt").textContent=yes?"See you there, "+name.split(" ")[0]+".":"Thanks for letting Young CEO know.";
   $("subj").textContent=subject;
   $("mail").href="mailto:"+TO+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(text);
-  $("wa").href="https://wa.me/?text="+encodeURIComponent("RSVP for Pierre's birthday\n"+text);
+  $("wa").href="https://wa.me/?text="+encodeURIComponent("RSVP for Young CEO's birthday\n"+text);
   form.style.display="none";done.classList.add("on");done.scrollIntoView({behavior:"smooth",block:"start"});
 });
 $("cp").addEventListener("click",async()=>{
