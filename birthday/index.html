@@ -95,13 +95,13 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:6px 18px 40px}
 
 <div class="done" id="done" aria-live="polite">
 <h2 id="dt"></h2>
-<p>One last step: send your reply so it reaches Young CEO.</p>
+<p>One last step: tap the button, WhatsApp opens with your reply ready. Just press send.</p>
 <div class="btns">
-<a class="mail" id="mail" href="#">Send by email</a>
-<a class="wa" id="wa" href="#">Send on WhatsApp</a>
+<a class="mail" id="wa" href="#">Send to Young CEO on WhatsApp</a>
+<a class="wa" id="mail" href="#">Send by email instead</a>
 <button class="copy" type="button" id="cp">Copy my reply</button>
 </div>
-<p class="alt">If the buttons don't open, email <code>ankouanepierre@gmail.com</code> with the subject <code id="subj"></code>.</p>
+<p class="alt">If the buttons don't open, WhatsApp <code>+44 7440 349209</code> or email <code>ankouanepierre@gmail.com</code> with the subject <code id="subj"></code>.</p>
 <button class="back" type="button" id="back">Change my answer</button>
 </div>
 </main>
@@ -127,7 +127,7 @@ form.addEventListener("submit",e=>{
   $("dt").textContent=yes?"See you there, "+name.split(" ")[0]+".":"Thanks for letting Young CEO know.";
   $("subj").textContent=subject;
   $("mail").href="mailto:"+TO+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(text);
-  $("wa").href="https://wa.me/?text="+encodeURIComponent("RSVP for Young CEO's birthday\n"+text);
+  $("wa").href="https://wa.me/447440349209?text="+encodeURIComponent("RSVP for Young CEO's birthday\n"+text);
   form.style.display="none";done.classList.add("on");done.scrollIntoView({behavior:"smooth",block:"start"});
 });
 $("cp").addEventListener("click",async()=>{
